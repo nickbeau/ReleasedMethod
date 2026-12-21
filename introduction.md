@@ -5,6 +5,8 @@
 
 The Released Method is a framework for planning and delivering software systems. It brings together lessons from agile practice and experience of complex projects, with an emphasis on delivering value to customers. Teams can adapt it to their size, structure and context; it is a guide to decisions, not a guarantee of an outcome or a checklist to follow without judgment.
 
+Software is not a destination but a journey. Release begins a continuing responsibility to learn from users, manage dependencies and change safely as the environment evolves. See [Software is a journey](software-journey.md) for the practices and evidence that sustain a product after launch.
+
 ## People, process and technology
 
 The method rests on three connected foundations. People provide the skills, collaboration and accountability needed to deliver. Process gives the team a shared way to plan, communicate and learn. Technology provides the tools and platforms that make the work possible.
