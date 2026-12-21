@@ -20,7 +20,7 @@ jobs:
   convert_via_pandoc:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: mkdir -p output
       - uses: docker://pandoc/core:2.9
         with:
@@ -55,7 +55,7 @@ jobs:
             usefulresources.md 
             glossary.md 
             whitepaper-crmme.io.md
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: output
           path: output
