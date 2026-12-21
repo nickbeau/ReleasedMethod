@@ -7,6 +7,9 @@ The **Released Method** recognises that startups live or die by the strength of 
 
 Inspired by insights from Angela Bee Chan of [Hackathons Australia](https://www.hackathonsaustralia.com/), the model focuses on lean execution early, followed by smart role expansion as the product matures.
 
+Treat the roles below as areas of responsibility, not a required headcount or job-title template. One person may cover several areas, and a growing team may share or split them. Make decision rights and handoffs explicit, and reassess coverage as the product's risks, customers, and obligations change.
+
+
 ---
 
 ## 🧪 Minimum Viable Team

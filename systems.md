@@ -7,6 +7,9 @@ In the Released Method, **systems are not just tools — they’re enablers**. T
 
 This guide outlines the essential systems every technology startup or software team should have in place to support high-velocity, high-quality delivery.
 
+Start with the capability the team needs, then choose tools that fit its scale, budget, and obligations. Name an owner for each system; document access, backup and recovery, and how to export or migrate the information it holds. Review permissions and integrations as people and responsibilities change. The examples below are options, not endorsements or prerequisites.
+
+
 ---
 
 ## 📄 Document Management
@@ -62,7 +65,7 @@ This guide outlines the essential systems every technology startup or software t
 **Why it matters**: You can’t scale quality without automation.
 
 - **Test Types** – Unit, integration, regression, and UI tests
-- **Coverage Targets** – Aim for 80%+ code coverage pre-release
+- **Coverage** — Use coverage to find gaps, not as proof of quality; prioritise tests around consequential behaviour and failure modes
 - **Fast Feedback** – Tests should run automatically on every push or PR
 
 🛠 Tools: Jest, NUnit, PyTest, Selenium, Cypress

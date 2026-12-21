@@ -86,12 +86,12 @@ Automated code review performed without executing the program. It detects syntax
 ---
 
 ## Code Coverage
-A metric that measures the percentage of your source code tested by automated tests. While 100% coverage isn’t always practical, aiming for **80%+** helps ensure confidence in code stability.
+A measure of which parts of the code are executed by tests, such as lines or branches. Coverage can reveal untested areas, but a high percentage does not show whether assertions are meaningful or risks are addressed. Interpret it alongside test results and exploratory work.
 
 ---
 
 ## Regression
-A *regression* is a bug introduced by a change that breaks functionality that previously worked. Prevented through strong test coverage, automated test suites, and post-fix validation.
+A regression is a change that causes previously working behaviour to fail or deteriorate. Regression tests, review, and post-fix validation can detect some regressions; monitoring and recovery plans help when one reaches production.
 
 ---
 
@@ -124,3 +124,13 @@ A popular trio representing the minimum viable founding team:
 - **Hustler** – Drives sales, partnerships, business growth
 - **Hacker** – Builds the product and manages tech
 - **Hipster** – Crafts the user experience, branding, and design
+
+---
+
+## Rollback and Mitigation
+A *rollback* returns a system to an earlier known state after a problematic change. Where reversal is unsafe or impossible, a *mitigation* reduces impact while the team investigates and fixes the issue. Plans should consider data changes, dependencies, and how to verify recovery.
+
+---
+
+## Residual Risk
+The risk that remains after controls and mitigations are applied. Before release, record known residual risks, their potential impact, the planned response, and who has authority to accept them.

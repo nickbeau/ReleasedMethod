@@ -28,7 +28,7 @@
 
 ## Introduction
 
-This document details a case study on the project CRMM.io. Built using the Released Method, CRMme.io is a real world example of the Released Method and how it can work in real life.
+This case study describes how the Released Method was applied to CRMMe.io, from the original idea through development, release, and marketing. It preserves the project's decisions and context as an example, not a controlled comparison or a promise of similar results. Technology choices, costs, and links reflect the period described and should be rechecked before reuse.
 
 ## Background
 
@@ -192,7 +192,7 @@ Seems that today, you need video. We put one together in about an hour using:
 
 * [Camtasia](https://www.techsmith.com/video-editor.html) - Always my go-to for video editing, Camtasia is quick and I know it really well. It's also amazing for putting together product demos and presentations. I've used it for about 20 years.
 * [Assets for Camtasia](https://library.techsmith.com/camtasia) - The Camtasia Asset library is an amazing and cost effective place to get video, audio and photo assets for Camtasia.
-* [Speechelo](https://speechelo.com/?hop=myketodiit) - While the website seems quite scammy, the product works well.
+* [Speechelo](https://speechelo.com/?hop=myketotit) — Used for voiceover in the video.
 
 You can judge for yourself:
 

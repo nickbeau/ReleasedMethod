@@ -3,7 +3,7 @@
 
 # Startup Checklist
 
-This checklist is your go-to guide for launching and scaling a technology startup. It doesn’t guarantee success — nothing does — but it gives you a solid operational foundation and eliminates the most common early-stage mistakes.
+Use this checklist to identify gaps in the foundations of a technology startup. It is a discussion aid, not a guarantee of success or a substitute for advice specific to your organisation. Adapt the items to your stage and risks; for each applicable item, record an owner, evidence, and a next review date. Mark items that do not yet apply and revisit them as the business grows.
 
 ---
 
@@ -62,7 +62,7 @@ Startups move fast — you need a well-rounded core from day one:
 * [ ] **Hacker** – Builds the product: writes code, solves problems, scales infrastructure
 * [ ] **Hipster** – Owns the user experience: design, UX, storytelling, brand
 
-Don’t start until you’ve got all three.
+Ensure these capabilities are covered, whether by separate people or by a small team sharing responsibilities. Revisit the balance as needs change.
 
 ---
 

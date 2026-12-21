@@ -3,7 +3,7 @@
 
 # Release Management
 
-**Release Management** is a critical pillar of the Released Method. It ensures every software release is reliable, production-ready, and aligned with quality expectations — without dragging delivery timelines or relying on luck. This pillar covers five core areas:
+Release management turns a finished change into a controlled delivery. It makes readiness, responsibility, deployment, and recovery explicit so that the team can balance delivery speed with the risks of change. The pillar covers five connected areas:
 
 - **Quality Bar**
 - **Automated Release Process**
@@ -23,6 +23,9 @@ Your bar should be high, but realistic. Typical criteria include:
 - Open bug count and severity
 - Percentage of features tested
 - Percentage of features documented
+
+Agree on the bar before the release, and record both the evidence and any exceptions. Counts and percentages are signals, not proof of readiness: consider the severity of open issues, the scope actually tested, operational monitoring, support readiness, and the consequences of failure. Name the person who can accept residual risk or postpone the release.
+
 
 Each feature/task progresses through tracked phases to ensure nothing is missed.
 
@@ -47,7 +50,7 @@ This gives you a shared, unambiguous definition of “done” at release scale.
 
 ## Automated Release Process
 
-Manual deployments are slow, error-prone, and unsustainable. The Released Method mandates **automation by default** — from build to release.
+Automate repeatable steps from build to release where practical. Automation reduces repetitive work and can make the process more consistent, but it still needs maintenance, access controls, and a human decision when risk or policy requires one.
 
 Automation should include:
 
@@ -56,7 +59,7 @@ Automation should include:
 - Packaging and deployment scripts
 - Environment validation checks
 
-Your goal is repeatable, reliable, hands-off releases.
+Aim for a repeatable, observable process with clear ownership and a tested recovery path.
 
 ---
 
@@ -67,7 +70,7 @@ You ship with confidence when your testing environment mirrors the real world. T
 - **Staging** – Mirrors production as closely as possible; used for final validation
 - **Production** – The live, customer-facing environment
 
-Staging is not optional. It’s your last safety net.
+Staging is an important check, not a guarantee. Document differences from production, protect test data, and plan production monitoring and rollback or mitigation for problems that staging cannot reveal.
 
 ---
 
@@ -100,4 +103,4 @@ Git is the standard. Use it well.
 
 ## Final Word
 
-Release Management isn’t just a checkpoint at the end — it’s a continuous discipline. The Released Method bakes it in from day one to ensure every build is production-worthy, every release is predictable, and your customers never get a “rough edge” build again.
+Release management is a continuous discipline rather than a checkpoint at the end. Prepare the team, the product, and the recovery plan throughout development; then use the evidence available to make a deliberate release decision and learn from the outcome.

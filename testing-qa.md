@@ -3,7 +3,9 @@
 
 # Testing and Quality Assurance
 
-In the Released Method, **Testing and Quality Assurance (QA)** are not afterthoughts — they’re embedded into the development process from day one. This pillar ensures your software is reliable, robust, and ready for real-world use, with a disciplined, layered approach to testing and a streamlined system for managing bugs.
+In the Released Method, testing and quality assurance (QA) are part of development from the start, not a final gate. A layered test strategy combines fast feedback with investigation of real user journeys and operational risks. It helps the team find problems early, understand the evidence behind a release decision, and respond when defects escape.
+
+Choose tests according to risk: what could fail, who would be affected, and how quickly would the team notice? No single test or coverage number proves quality. Review results alongside exploratory findings, known limitations, and the ability to monitor and recover after release.
 
 ---
 
@@ -84,6 +86,9 @@ Triage is a regular session to assess, prioritise, and assign bugs or feature re
 - **Assignment**: Allocated to a developer, tester, or analyst
 - **Review Loop**: Continuous reassessment ensures relevance and proper priority
 
+Treat these levels as a starting point, not a universal service-level agreement. Agree on definitions with the team and support stakeholders, taking account of impact, frequency, exposure, and available workarounds. Record the decision and an owner for deferred issues, then revisit them when circumstances change. Security issues may need a private reporting path rather than an ordinary shared bug report.
+
+
 ---
 
 ## 🔁 Post-Triage: Fix, Validate, Regress
@@ -98,12 +103,7 @@ Once fixed, bugs go through validation and regression checks:
 
 ## 🧠 Why It Matters
 
-QA in the Released Method isn’t about bureaucracy — it’s about confidence. Testing ensures:
-
-- Your product behaves as expected
-- Your team isn’t firefighting post-release bugs
-- Your users trust your software
-- Your business avoids downtime, rework, and customer churn
+Testing and QA provide evidence about behaviour and expose risks before and after release. They can reduce rework and support confidence, but no test suite can prove the absence of defects or guarantee that users will trust the product. Report what was tested, what was not, and any unresolved issues to the people making the release decision.
 
 ---
 

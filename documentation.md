@@ -3,7 +3,9 @@
 
 # Documentation
 
-Documentation isn’t just a box-ticking exercise — it’s foundational to building, scaling, and supporting software that doesn’t fall apart under pressure. Good documentation brings clarity, reduces risk, accelerates onboarding, and improves long-term maintainability. This guide outlines the key types of documentation you should invest in at each stage of a software project.
+Documentation helps people understand, use, operate, and change software. It is most useful when it answers a real reader's question and stays close to the work it describes. This chapter outlines the documents a team may need throughout a project; choose the depth and format to suit the audience and risk.
+
+Assign an owner, identify the intended audience, and review documentation when the product or process changes. Record decisions and their rationale, not just the current state. Test important instructions with someone who did not write them, and retire or label material that is no longer current.
 
 ---
 
@@ -22,7 +24,7 @@ An effective vision is short, sharp, and motivating. If it doesn’t fit on a sl
 
 ## 2. Architecture
 
-Your architecture sets the tone for everything else — get this wrong and you’ll be rebuilding in six months. Define the tech stack, design patterns, integration strategy, and architectural principles early. Focus on scalability, maintainability, performance, and security. Document:
+Architecture documentation explains the system's important structures and decisions. Describe the technology, integrations, and principles at a level useful to the people building and operating it. Include the constraints and assumptions behind decisions, and revisit them as the product evolves:
 
 - Technology choices and rationale
 - Core components and how they interact
@@ -43,7 +45,7 @@ Include:
 - Deployment process and environments
 - Testing frameworks and coverage expectations
 
-Good developer docs = faster onboarding + fewer stupid mistakes.
+Clear, maintained developer documentation helps people contribute and reduces avoidable rework.
 
 ---
 
@@ -109,4 +111,4 @@ Quality control includes:
 
 ## Final Word
 
-Strong documentation makes everything easier — onboarding, scaling, debugging, selling, and supporting your product. Bake it into your process early. If your docs are an afterthought, so is your product.
+Treat documentation as part of delivery, with the same attention to review and maintenance as the product itself. Clear, current guidance helps users and colleagues act with confidence.

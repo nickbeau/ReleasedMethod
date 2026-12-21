@@ -1,50 +1,34 @@
 ---
 ---
 
-# Pillars of the Released Process
+# Pillars of the Released Method
 
-The **Released Process** is built on six core pillars that support the full lifecycle of software delivery — from initial planning through to commercial success. Each pillar addresses a critical dimension of what it takes to deliver great software at scale: strategy, execution, quality, release, clarity, and customer reach.
+The Released Method organises software delivery around six connected areas. Each has a distinct purpose, but none works in isolation: a release plan depends on a credible delivery plan, for example, while users and support teams need documentation that matches the released product. Adapt the practices in each area to the product, team and risks involved.
 
----
+## 1. Management reporting
 
-## 1. [Management Reporting](management-reporting.md)
+[Management reporting](management-reporting.md) gives decision-makers a shared view of progress, risks and expected delivery. Choose measures that answer a decision the team needs to make, such as whether scope, cost or quality is changing. Report trends and uncertainty alongside the numbers; a metric is a prompt for discussion, not proof of an outcome.
 
-Management reporting provides the visibility needed to steer a project with confidence. It tracks critical metrics like burndown, test coverage, regressions, cadence, cost, and delivery estimates. The goal is simple: deliver insights, not noise — and enable fast, informed decision-making at every level.
+## 2. Software planning and development
 
----
+[Software planning and development](software-planning.md) connects the desired outcome to the work needed to achieve it. Define scope and priorities, identify dependencies and constraints, and revisit estimates as evidence improves. Keep development aligned with the needs of users and the organisation rather than treating the plan as fixed.
 
-## 2. [Software Planning and Development](software-planning.md)
+## 3. Testing and quality assurance
 
-This is where ideas become reality. From defining scope and timelines to allocating resources and adopting agile practices, this pillar ensures development is aligned with business goals. It’s not just about writing code — it’s about delivering the right thing, the right way, at the right time.
+[Testing and quality assurance](testing-qa.md) make expectations explicit and provide evidence about the product's behaviour. Combine suitable automated and exploratory tests, track regressions, and agree how defects will be assessed. Quality is a shared responsibility throughout delivery, not a gate left to the end.
 
----
+## 4. Release management
 
-## 3. [Testing and Quality Assurance](testing-qa.md)
+[Release management](release-management.md) coordinates the movement of a version through environments and into use. It includes versioning, environment control, deployment and readiness decisions. Before release, establish ownership, communicate the change, and prepare a way to monitor and respond if the deployment does not behave as expected.
 
-Quality isn’t optional — it’s embedded. This pillar covers robust test frameworks, automation, CI/CD pipelines, and regression tracking. The aim is to catch issues early, ship confidently, and maintain high standards without slowing down delivery.
+## 5. Documentation
 
----
+[Documentation](documentation.md) helps readers install, use, develop and support the product. It can include technical guides, user guidance and release notes. Identify the audience and owner for each document, update it with the product, and make it easy to find.
 
-## 4. [Release Management](release-management.md)
+## 6. Selling
 
-This is where planning meets execution. Release management defines how software moves through environments — from dev to test to prod — with minimal risk and maximum control. It includes deployment strategies, versioning, environment control, and go-live readiness.
+[Selling](sales-kit.md) connects a product with the people and organisations it is intended to serve. Positioning, pricing, customer targeting and supporting materials should reflect what the product actually provides. Feedback from customers can also inform priorities for future delivery.
 
----
+## Working across the pillars
 
-## 5. [Documentation](documentation.md)
-
-Documentation underpins everything: onboarding, development, support, and adoption. This pillar covers technical guides, SDKs, install instructions, release notes, and user-facing content. Good documentation saves time, reduces friction, and increases product value.
-
----
-
-## 6. [Selling](sales-kit.md)
-
-The final pillar ensures your software reaches the market and resonates. This includes sales kits, pricing models, positioning, customer targeting, and marketing assets. Selling isn’t a separate phase — it’s an integrated part of building something people want and are willing to pay for.
-
----
-
-## Bringing It All Together
-
-These six pillars form a complete, battle-tested framework for managing modern software delivery. They're not standalone functions — they’re interdependent. Weakness in one affects the others.
-
-The Released Process brings them together in a structured, adaptable way — ensuring every product is not just built well, but delivered, adopted, and scaled successfully.
+Review the pillars together at planning and release milestones. For example, a change in scope may affect test coverage, release readiness, documentation and the message given to customers. Record the decision, its owner and any follow-up so that each affected team can act on the same information.

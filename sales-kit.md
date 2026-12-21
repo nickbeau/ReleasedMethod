@@ -7,6 +7,9 @@ The **Selling** pillar of the Released Method equips your team to effectively po
 
 This pillar focuses on building a complete, repeatable sales kit that can scale with your business and adapt to different stages of the sales funnel.
 
+Use these materials to support a useful conversation, not to promise outcomes the product cannot deliver. Tailor each asset to the audience, substantiate claims, and keep pricing, scope, limitations, and dates current. Assign owners and review assets with product, delivery, and legal or commercial stakeholders where appropriate.
+
+
 ---
 
 ## 🔑 Key Deliverables for the Sales Process

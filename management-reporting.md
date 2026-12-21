@@ -59,12 +59,12 @@ Tracking test and regression metrics helps keep quality visible — not just a �
 
 Report on:
 
-- **Test Coverage Growth** – More tests over time = confidence in growing codebase.
+- **Test coverage:** Track coverage of important behaviour and risks. A larger test count alone does not demonstrate quality.
 - **Bug Trends** – Track open bugs, fix rates, and age of unresolved issues.
 - **Zero-Bug Bounce** – A milestone where all known issues are cleared (if only briefly).
 - **Regression Rate** – How often new changes break previously working features. Lower = healthier codebase.
 
-> 📉 High regression = tech debt or flaky tests. Either way, it’s a red flag.
+> A rising regression rate warrants investigation. Check the definition and data first, then examine recent changes, test reliability and underlying causes before choosing a response.
 
 Useful measures to include:
 
@@ -167,4 +167,10 @@ Keep it:
 
 - **Focused** – Stick to what matters.
 - **Honest** – Don’t sugar-coat or hide behind averages.
-- **Regular** – Weekly is typical; fortnightly is the minimum.
+- **Regular:** Agree a cadence that matches decision cycles and delivery risk; escalate material changes promptly between reports.
+
+### Interpreting the numbers
+
+Define each measure, its source, period and owner before sharing it. Show changes to scope or classification alongside trends so that readers can distinguish a real shift from a change in measurement. Avoid comparing story points or velocity across teams: their estimates and work are not necessarily comparable.
+
+Use reports to support conversation and decisions, not to rank individuals. Summarise only the information the audience needs, protect sensitive detail, and record the decision, owner and follow-up for material risks or variances.
