@@ -5,7 +5,7 @@
 
 In the Released Method, testing and quality assurance (QA) are part of development from the start, not a final gate. A layered test strategy combines fast feedback with investigation of real user journeys and operational risks. It helps the team find problems early, understand the evidence behind a release decision, and respond when defects escape.
 
-Choose tests according to risk: what could fail, who would be affected, and how quickly would the team notice? No single test or coverage number proves quality. Review results alongside exploratory findings, known limitations, and the ability to monitor and recover after release.
+Choose tests according to risk: what could fail, who would be affected, and how quickly would the team notice? No single test or coverage number proves quality. Review results alongside exploratory findings, known limitations, and the ability to monitor and recover after release. Maintain these checks for dependency and platform changes as well as features; see [Software is a journey](software-journey.md) for the continuing stewardship loop.
 
 ---
 

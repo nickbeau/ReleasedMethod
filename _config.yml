@@ -23,6 +23,11 @@ defaults:
     values:
       nav_key: introduction
   - scope:
+      path: "agentic-development.md"
+      type: pages
+    values:
+      nav_key: agentic
+  - scope:
       path: "why.md"
       type: pages
     values:

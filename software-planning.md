@@ -117,7 +117,7 @@ The aim is to deliver tested software that can evolve with the needs of users an
 
 Start with a goal that describes the outcome to be tested, not only a list of tasks. Review the highest-priority work with the people who will implement and use it. Record acceptance criteria, dependencies, risks and assumptions; split work into slices small enough to review and test within the iteration.
 
-Reserve capacity for support, defects and technical maintenance as well as new work. At the review, compare the result with the goal, record feedback and decide what changes next. If a planned increment is not ready, make its status and remaining risks visible rather than treating a demonstration as evidence of release readiness.
+Reserve capacity for support, defects and technical maintenance as well as new work. At the review, compare the result with the goal, record feedback and decide what changes next. If a planned increment is not ready, make its status and remaining risks visible rather than treating a demonstration as evidence of release readiness. Include dependency updates and expiring platform support in this capacity; see [Software is a journey](software-journey.md) for how to prioritise and verify continuing change.
 
 ## Planning agentic work
 
