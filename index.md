@@ -11,6 +11,7 @@ The Released Method is a practical framework for planning, building, and releasi
 ## Contents
 
 - [Introduction](introduction.md) – Overview and origins of the Released Method  
+- [Agentic development and Symphony](agentic-development.md) — Bounded autonomy, human review and delivery
 - [Pillars](pillars.md) – Core principles that guide the process  
 - [Systems](systems.md) – Key systems used to support delivery  
 - [Why?](why.md) – The rationale behind the method  

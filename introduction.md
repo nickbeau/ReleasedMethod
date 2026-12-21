@@ -22,3 +22,7 @@ The method grew from the author's experience at Microsoft around the turn of the
 Begin with the outcome the work is intended to achieve and the people who will use it. Make responsibilities and decisions visible, establish a way to receive feedback, and adjust the approach as the team learns. Apply the principles in proportion to the risks and complexity of the work rather than adopting ceremonies for their own sake.
 
 The following pages describe the [pillars](pillars.md), [systems](systems.md) and [team model](team-model.md) that support the method. Together they provide a starting point for a conversation about how a team will plan, build, test and release its work.
+
+## Agentic delivery
+
+The method also applies when agents perform parts of delivery. People still frame the outcome, make decisions and accept the work; agents operate within agreed boundaries and provide changes for review. Released Group's Symphony is one way of putting this into practice. See [Agentic development and Symphony](agentic-development.md) for the delivery loop, controls and evidence.

@@ -81,6 +81,10 @@ As your user base grows, so does your team. You’ll need to invest in specialis
 
 ---
 
+## People and agents
+
+Agents can assist with bounded delivery tasks, but are not accountable team members. Name a human owner for the brief, technical decisions, review and release. In Symphony, the senior principal works with the client to frame the problem and reviews material changes; other team roles contribute their expertise and independent challenge. Reserve capacity for review and escalation rather than counting generated work as finished. See [Agentic development and Symphony](agentic-development.md).
+
 ## Final Word
 
 Startups don’t scale by accident — they scale by evolving the team at the right pace. The Released Method team model helps you build lean, grow strategically, and ensure that every function — from code to customer — is covered.

@@ -4,6 +4,9 @@
 - key: introduction
   label: Introduction
   url: /introduction.html
+- key: agentic
+  label: Agentic Delivery
+  url: /agentic-development.html
 - key: why
   label: Why
   url: /why.html
