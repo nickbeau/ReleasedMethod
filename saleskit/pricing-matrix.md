@@ -16,3 +16,8 @@ Pricing Matrix Templates are available [here](https://www.slideteam.net/powerpoi
 | Feature 1 | Yes | Yes | Yes |
 | Feature 2 | No | Yes | Yes |
 | Feature 3 | No | No | Yes |
+
+
+## Using the matrix
+
+The figures above are illustrative, not an offer. For a real matrix, state the currency, billing period, unit of charge, included usage, overage rates, taxes, discounts, and contract or renewal terms. Explain the difference between monthly and annual prices and link to the governing terms. Confirm the figures with the responsible commercial owner and date the version before distribution.

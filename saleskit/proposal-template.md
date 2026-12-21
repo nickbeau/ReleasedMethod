@@ -23,7 +23,12 @@ If you are moving from legacy technology, describe how this process will occur.
 Describe how the customer will purchase the software and when they start paying.
 
 ## Change Management Plan
-Describe how staff will adopt the new technology bd be trained to be effective and proficient in its use.
+Describe how staff will adopt the technology and what training and support they will need.
 
 ## Risk Management Plan
 Describe any risks the customer may have implementing the technology and how you think they can be mitigated.
+
+
+## Scope and review
+
+Define deliverables, exclusions, assumptions, dependencies, responsibilities, milestones, and acceptance criteria. State pricing, taxes, payment schedule, validity period, and how changes to scope will be handled. Identify open decisions and risks rather than presenting estimates as guarantees. Review the proposal with delivery and commercial owners, and obtain appropriate legal review before treating it as a contract.

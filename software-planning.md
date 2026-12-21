@@ -96,7 +96,7 @@ Each sprint incorporates **all four phases** to maintain momentum, encourage fee
 - Balanced workloads
 - Regular customer checkpoints
 - Ongoing technical excellence
-- No dead sprints or pointless refactoring loops
+- A clear purpose for maintenance and refactoring work, with time reserved for technical health
 
 Key ceremonies include:
 
@@ -111,4 +111,10 @@ Key ceremonies include:
 
 The Software Planning and Development pillar is where strategy becomes execution. It blends agility with rigour, creativity with accountability, and iteration with direction.
 
-It ensures your team doesn’t just *write code* — it delivers working, tested, valuable software that evolves with your users and your business.
+The aim is to deliver tested software that can evolve with the needs of users and the business, while making progress and remaining risk visible.
+
+## Planning a sprint
+
+Start with a goal that describes the outcome to be tested, not only a list of tasks. Review the highest-priority work with the people who will implement and use it. Record acceptance criteria, dependencies, risks and assumptions; split work into slices small enough to review and test within the iteration.
+
+Reserve capacity for support, defects and technical maintenance as well as new work. At the review, compare the result with the goal, record feedback and decide what changes next. If a planned increment is not ready, make its status and remaining risks visible rather than treating a demonstration as evidence of release readiness.

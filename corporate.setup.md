@@ -3,9 +3,9 @@
 
 # Corporate Setup
 
-Getting your company structure right from the beginning avoids a mountain of legal, financial, and operational headaches later. This checklist assumes you’re setting up a single legal entity (LLC or Pty Ltd) to trade and hold IP.
+Establishing a company involves choices about ownership, tax, governance, contracts, and intellectual property. This checklist assumes a single legal entity, but examples such as an Australian Pty Ltd, ABN, ACN, GST, and PAYG do not apply everywhere. Adapt it to the jurisdiction and circumstances of the business.
 
-> 💡 **Warning:** This isn’t legal advice. Talk to an accountant and a lawyer. Shortcuts now will cost you down the track.
+> **Note:** This is a starting point for discussion, not legal, tax, or financial advice. Consult qualified advisers in the relevant jurisdiction before making decisions, and verify current requirements with the appropriate authorities.
 
 ---
 
@@ -30,7 +30,7 @@ Getting your company structure right from the beginning avoids a mountain of leg
   Lock in your .com / .com.au and any variations that matter.
 
 * [ ] **Set Up Professional Email**
-  Use Google Workspace or Microsoft 365 — free Gmail is for amateurs.
+  Choose a managed email service and a business domain, with appropriate account recovery and access controls.
 
 * [ ] **Get Cloud Accounting Software**
   Xero, QuickBooks or similar. Your accountant should have a preference — go with that.

@@ -3,48 +3,22 @@
 
 # Introduction to the Released Method
 
-The **Released Method** is a pragmatic, real-world-tested approach to managing and delivering large-scale software systems. It was born during the rise of agile methodologies and blends the best of those practices with lessons learned from decades of hands-on experience.
+The Released Method is a framework for planning and delivering software systems. It brings together lessons from agile practice and experience of complex projects, with an emphasis on delivering value to customers. Teams can adapt it to their size, structure and context; it is a guide to decisions, not a guarantee of an outcome or a checklist to follow without judgment.
 
-Unlike one-size-fits-all frameworks, the Released Method adapts to the scale, complexity, and structure of your software product team — while staying laser-focused on delivering value to customers.
+## People, process and technology
 
----
+The method rests on three connected foundations. People provide the skills, collaboration and accountability needed to deliver. Process gives the team a shared way to plan, communicate and learn. Technology provides the tools and platforms that make the work possible.
 
-## What Sets It Apart
+Invest in all three. A strong process cannot compensate for a team without the right skills or support, and capable people need practical tools and clear agreements. Choose technology for the problem it solves, and revisit those choices as the product and team evolve.
 
-The Released Method isn’t just about process. It rests on a three-part foundation:
+![The relationship between people, process and technology](img/people-process-technology.png)
 
-- **People** – Great software starts with great teams. This method depends on skilled, collaborative, cross-functional groups.
-- **Process** – A flexible, lean framework built on proven agile principles, adapted for modern challenges.
-- **Technology** – A practical, adaptable tech stack that evolves with the product.
+## Origins
 
-Each element must be invested in and balanced. Ignore one, and the whole thing topples.
+The method grew from the author's experience at Microsoft around the turn of the millennium, when software teams were questioning heavyweight approaches and adopting agile practices. It builds on ideas associated with Scrum and Extreme Programming, refined through experience of delivering complex systems.
 
-| Area       | Investment                                                                                   |
-|------------|----------------------------------------------------------------------------------------------|
-| People     | Hire and empower the right team, with all key roles filled by competent professionals.       |
-| Process    | Implement the Released Method’s core pillars to drive focus, speed, and quality.             |
-| Technology | Use solid, scalable tools and platforms — no tech for tech’s sake.                           |
+## Using the method
 
-![PPP Triangle](img/people-process-technology.png)
+Begin with the outcome the work is intended to achieve and the people who will use it. Make responsibilities and decisions visible, establish a way to receive feedback, and adjust the approach as the team learns. Apply the principles in proportion to the risks and complexity of the work rather than adopting ceremonies for their own sake.
 
----
-
-## Where It Came From
-
-The Released Method originated during the author’s time at Microsoft around the turn of the millennium — a time when the industry was shifting away from the rigid, misunderstood Waterfall method.
-
-Frustration with bloated, outdated processes gave rise to agile frameworks like Scrum and XP. While some of their early practices were radical, their underlying principles were sound.
-
-The Released Method builds on those foundations, refined and reworked to suit the scale, speed, and complexity of software development in the 2020s.
-
----
-
-## The Method in Practice
-
-This is not a rulebook — it’s a framework. The Released Method is:
-
-- **Principle-based** – Grounded in agile values, not ceremonies.
-- **Flexible** – Designed to fit the real world, not an ideal one.
-- **Outcome-driven** – Focused on delivery, quality, and user value.
-
-It’s shaped by years of hard-won lessons in shipping complex systems — and built to help teams navigate ambiguity, deliver with confidence, and scale without chaos.
+The following pages describe the [pillars](pillars.md), [systems](systems.md) and [team model](team-model.md) that support the method. Together they provide a starting point for a conversation about how a team will plan, build, test and release its work.

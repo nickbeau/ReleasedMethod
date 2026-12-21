@@ -16,3 +16,8 @@ This is a short 30-minute presentation on the solution.
 
 ## 30 Slide Pitch
 This is a 45 + Questions = 1hr deep session on the solution.
+
+
+## Build for the conversation
+
+Choose the length for the audience and time available rather than treating slide counts as a rule. Start with the customer's problem, show the solution and evidence for its benefits, then explain fit, constraints, and the next step. Leave time for questions. Use legible visuals and accessible contrast; verify claims, demos, prices, and customer references before presenting.

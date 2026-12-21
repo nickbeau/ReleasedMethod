@@ -25,3 +25,8 @@ Microsoft have a [DataSheet Template](https://templates.office.com/en-au/technol
 
  ## Availability
  Specifically for SaaS applications, the datasheet needs to contain information on availability guarantees and Service Level Agreements.
+
+
+## Review before distribution
+
+State the product version, supported environments, dependencies, limits, and the date of the information. Distinguish generally available features from planned ones and link to authoritative support and service terms rather than implying guarantees. Validate technical claims with the product team and assign an owner to update the datasheet when the offer changes.
