@@ -101,6 +101,10 @@ Git is the standard. Use it well.
 
 ---
 
+## Releasing agent-assisted changes
+
+Agent-generated changes follow the same readiness and recovery controls as any other change. The principal or designated reviewer examines the versioned diff, test and documentation evidence, unresolved risks and deployment plan before approval. Symphony describes deployment through standard GitHub or Azure DevOps pipelines with observability; keep production permissions limited and retain a human release decision. See [Agentic development and Symphony](agentic-development.md).
+
 ## Final Word
 
 Release management is a continuous discipline rather than a checkpoint at the end. Prepare the team, the product, and the recovery plan throughout development; then use the evidence available to make a deliberate release decision and learn from the outcome.

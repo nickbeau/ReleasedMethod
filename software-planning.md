@@ -118,3 +118,9 @@ The aim is to deliver tested software that can evolve with the needs of users an
 Start with a goal that describes the outcome to be tested, not only a list of tasks. Review the highest-priority work with the people who will implement and use it. Record acceptance criteria, dependencies, risks and assumptions; split work into slices small enough to review and test within the iteration.
 
 Reserve capacity for support, defects and technical maintenance as well as new work. At the review, compare the result with the goal, record feedback and decide what changes next. If a planned increment is not ready, make its status and remaining risks visible rather than treating a demonstration as evidence of release readiness.
+
+## Planning agentic work
+
+Translate the agreed outcome into a living specification with acceptance criteria, constraints, dependencies and a named decision-maker. Divide agent work into bounded, reviewable slices. Specify the allowed context, tools and stop conditions for each slice, and leave time for a person to assess proposals, tests and the resulting diff.
+
+In Symphony, the principal and client frame the brief and the principal selects the design. As feedback changes the brief, update the specification and re-evaluate scope and risk instead of allowing an agent to infer new authority. See [Agentic development and Symphony](agentic-development.md).

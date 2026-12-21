@@ -107,6 +107,10 @@ Testing and QA provide evidence about behaviour and expose risks before and afte
 
 ---
 
+## Testing agent-generated changes
+
+Ask the agent to supply tests and explain what they cover, then review both the implementation and its tests against the acceptance criteria. Add independent boundary, failure and security cases where appropriate; generated code and tests may repeat the same mistaken assumption. Run checks in an appropriate environment, investigate failures and document gaps. A human reviewer decides whether the evidence supports the change. See [Agentic development and Symphony](agentic-development.md).
+
 ## Final Word
 
 Testing and QA in the Released Method are disciplined, automated where possible, and reinforced by strong bug triage and feedback loops. It’s a system that scales with your team — and protects your reputation as you ship faster, smarter, and with fewer surprises.
