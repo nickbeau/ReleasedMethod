@@ -16,6 +16,7 @@ The Released Method is a practical framework for planning, building, and releasi
 - [Software planning](software-planning.md) — Scope and iteration planning
 - [Testing and QA](testing-qa.md) — Test strategy and defect management
 - [Release management](release-management.md) — Readiness and controlled delivery
+- [Operating and modernising a live product](operating-live-products.md) — Staged rollouts and reporting decisions
 - [Documentation](documentation.md) — Guidance for users and teams
 - [Selling](sales-kit.md) — Sales materials and process
 - [Startup checklist](startup-checklist.md) — A working checklist

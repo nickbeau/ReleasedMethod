@@ -90,6 +90,7 @@ Cover:
 - Supported platforms (OS, browsers, hardware)
 - Versioning policy (e.g. SemVer)
 - Release notes (features, bug fixes, breaking changes)
+- Rollout evidence by environment, what remains unverified, and the next owner or decision (see the [release receipt](operating-live-products.md#verify-communicate-and-keep-a-way-back))
 - Update/rollback instructions
 - EOL (end-of-life) policies
 

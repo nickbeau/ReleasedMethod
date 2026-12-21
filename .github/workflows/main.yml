@@ -40,7 +40,8 @@ jobs:
             management-reporting.md 
             software-planning.md 
             testing-qa.md 
-            release-management.md 
+            release-management.md
+            operating-live-products.md
             documentation.md 
             sales-kit.md 
             saleskit/sales-presentations.md 

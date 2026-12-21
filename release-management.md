@@ -72,6 +72,8 @@ You ship with confidence when your testing environment mirrors the real world. T
 
 Staging is an important check, not a guarantee. Document differences from production, protect test data, and plan production monitoring and rollback or mitigation for problems that staging cannot reveal.
 
+For a live product, distinguish the reviewed change, the qualified artifact, the verified deployment and user acceptance. The [live-product playbook](operating-live-products.md#deliver-a-small-change-with-evidence) includes a release receipt and checks for site-specific behaviour.
+
 ---
 
 ## Release Authorization
