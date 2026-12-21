@@ -7,6 +7,8 @@
 
 ---
 
+This chapter covers reporting on the delivery project itself. If you are replacing reporting **inside** a live product, use the [reporting replacement playbook](operating-live-products.md#replace-reporting-without-changing-its-meaning) to preserve definitions, access and exports.
+
 ## Key Outcomes
 
 Management reporting should produce a clear picture of how the project is progressing. Core outputs include:

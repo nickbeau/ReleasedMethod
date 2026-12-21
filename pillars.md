@@ -21,6 +21,8 @@ The Released Method organises software delivery around six connected areas. Each
 
 [Release management](release-management.md) coordinates the movement of a version through environments and into use. It includes versioning, environment control, deployment and readiness decisions. Before release, establish ownership, communicate the change, and prepare a way to monitor and respond if the deployment does not behave as expected.
 
+For established software, [operating and modernising a live product](operating-live-products.md) puts these pillars into practice through staged rollout, evidence and reporting acceptance.
+
 ## 5. Documentation
 
 [Documentation](documentation.md) helps readers install, use, develop and support the product. It can include technical guides, user guidance and release notes. Identify the audience and owner for each document, update it with the product, and make it easy to find.

@@ -99,6 +99,8 @@ Once fixed, bugs go through validation and regression checks:
 - **Regression Testing** – New tests are added to ensure the issue doesn’t return
 - **Closure** – The bug is marked as Closed only after confirmation and coverage
 
+When an issue depends on a role, site or browser session, name the path and environment each check covers. A clean session and synthetic users do not replace testing an upgrade in an existing session or acceptance by the affected role. See the [live-product investigation guide](operating-live-products.md#follow-the-journey-not-the-first-explanation).
+
 ---
 
 ## 🧠 Why It Matters
